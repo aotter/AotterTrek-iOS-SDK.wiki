@@ -1,5 +1,3 @@
-# Set User (optional) #
-
 1. set client user for login / socoial network login
   ```objective-c
   [[AotterTrek sharedAPI] ATUserInitialWithDeviceId:@"<identifierForVendor>"
